@@ -24,7 +24,7 @@
     "@types/lodash": "^4.17.20",
     "@types/lodash.debounce": "^4.0.9",
     "@types/lodash.throttle": "^4.1.9",
-    "axios": "^1.13.2",
+    "axios": "^1.16.0",
     "events": "^3.3.0",
     "expo": "54.0.23",
     "expo-application": "~7.0.7",
